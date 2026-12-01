@@ -277,12 +277,29 @@ Run the notebooks in the following order:
 
 Execute each notebook from top to bottom. Confirm that dataset paths, output paths, split sizes, feature exclusions, selected model, threshold, and metrics agree with this README and the final report.
 
+> **Note:** `Notebooks/Preprocessing.ipynb` contains an earlier exploratory modelling section (XGBoost at threshold `0.144`) that is **superseded** by `Notebooks/02_Model_Application.ipynb` (Logistic Regression at threshold `0.2611`).
+
 **Notebook links**
 
-- EDA / preprocessing: `ADD_VERIFIED_COLAB_LINK`
-- Model application: `ADD_VERIFIED_COLAB_LINK`
+- EDA / preprocessing: [Preprocessing.ipynb on Google Colab](https://colab.research.google.com/github/abhi-7-7/Flight_Delay_Prediction/blob/main/Notebooks/Preprocessing.ipynb)
+- Model application: [02_Model_Application.ipynb on Google Colab](https://colab.research.google.com/github/abhi-7-7/Flight_Delay_Prediction/blob/main/Notebooks/02_Model_Application.ipynb)
 
-Replace these placeholders with the actual notebook URLs and ensure the sharing permissions allow your evaluator to open them.
+### Live demo
+
+A standalone Streamlit live demo of the selected Phase 1 Logistic Regression pipeline (`demo/model.joblib`, threshold `0.2611`) lives in `demo/` and requires only compact precomputed lookup tables in `demo/app_data/` (no raw 336k-row dataset needed at runtime).
+
+```bash
+pip install -r demo/requirements.txt
+streamlit run demo/app.py
+```
+
+To rebuild `demo/model.joblib` and `demo/app_data/` from `Datasets/flights.zip`:
+
+```bash
+python demo/train_export.py
+```
+
+For Streamlit Community Cloud deployment (once merged to `main`), point **Main file path** to `demo/app.py` (which uses `demo/requirements.txt`).
 
 ### Generated outputs
 

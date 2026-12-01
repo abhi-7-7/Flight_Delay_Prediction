@@ -1,0 +1,66 @@
+[
+  {
+    "carrier": "9E",
+    "name": "Endeavor Air Inc."
+  },
+  {
+    "carrier": "AA",
+    "name": "American Airlines Inc."
+  },
+  {
+    "carrier": "AS",
+    "name": "Alaska Airlines Inc."
+  },
+  {
+    "carrier": "B6",
+    "name": "JetBlue Airways"
+  },
+  {
+    "carrier": "DL",
+    "name": "Delta Air Lines Inc."
+  },
+  {
+    "carrier": "EV",
+    "name": "ExpressJet Airlines Inc."
+  },
+  {
+    "carrier": "F9",
+    "name": "Frontier Airlines Inc."
+  },
+  {
+    "carrier": "FL",
+    "name": "AirTran Airways Corporation"
+  },
+  {
+    "carrier": "HA",
+    "name": "Hawaiian Airlines Inc."
+  },
+  {
+    "carrier": "MQ",
+    "name": "Envoy Air"
+  },
+  {
+    "carrier": "OO",
+    "name": "SkyWest Airlines Inc."
+  },
+  {
+    "carrier": "UA",
+    "name": "United Air Lines Inc."
+  },
+  {
+    "carrier": "US",
+    "name": "US Airways Inc."
+  },
+  {
+    "carrier": "VX",
+    "name": "Virgin America"
+  },
+  {
+    "carrier": "WN",
+    "name": "Southwest Airlines Co."
+  },
+  {
+    "carrier": "YV",
+    "name": "Mesa Airlines Inc."
+  }
+]

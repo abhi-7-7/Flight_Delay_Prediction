@@ -1,0 +1,30 @@
+{
+  "selected_model": "Logistic Regression",
+  "scikit_learn_version": "1.7.2",
+  "n_features_encoded": 2071,
+  "validation_ap": 0.2347115810594361,
+  "validation_roc_auc": 0.6444852190802699,
+  "reproduced_val_max_f1_threshold": 0.26192183249577516,
+  "frozen_threshold": 0.2611,
+  "test_ap": 0.3358083534071199,
+  "test_roc_auc": 0.6068658561498924,
+  "test_precision_at_0_2611": 0.34160977758203037,
+  "test_recall_at_0_2611": 0.4449304460060232,
+  "test_f1_at_0_2611": 0.3864839613827468,
+  "test_accuracy_at_0_2611": 0.6351243725806153,
+  "base_rate_overall": 0.2446952154600942,
+  "base_rate_train": 0.26373853495432353,
+  "base_rate_val": 0.15695333285395843,
+  "base_rate_test": 0.2583023096442,
+  "original_notebook_metrics": {
+    "validation_ap": 0.2348,
+    "validation_roc_auc": 0.6446,
+    "threshold": 0.2611,
+    "test_ap": 0.3359,
+    "test_roc_auc": 0.607,
+    "test_precision": 0.3415,
+    "test_recall": 0.4456,
+    "test_f1": 0.3867,
+    "test_accuracy": 0.6349
+  }
+}
